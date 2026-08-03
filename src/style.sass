@@ -594,47 +594,136 @@ body
 // ==========================================
 
 // Планшеты и телефоны (меньше 992px)
+// ============================================
+//  Планшеты (до 992px)
+// ============================================
 @media (max-width: 992px)
   .about-container
     grid-template-columns: 1fr
-    gap: 32px
+    gap: 40px
 
   .portfolio-grid
     grid-template-columns: repeat(2, 1fr)
+    gap: 20px
 
   .process-grid
     grid-template-columns: 1fr
-    gap: 20px
+    gap: 24px
 
   .process-line
-    display: none // Убираем пунктирную линию на мобилках, чтобы не ломать верстку
+    display: none
 
   .footer-grid
     grid-template-columns: 1fr
-    gap: 32px
+    gap: 40px
+    text-align: center
 
-// Телефоны (меньше 576px)
-@media (max-width: 576px)
+  .footer-grid > *
+    display: flex
+    flex-direction: column
+    align-items: center
+
+// ============================================
+//  Планшеты поменьше / большие телефоны (до 768px)
+// ============================================
+@media (max-width: 768px)
   .hero-title
-    font-size: 34px
+    font-size: clamp(28px, 8vw, 42px)
+
+  .hero-subtitle
+    font-size: 16px
+
+  .about-bento
+    grid-template-columns: 1fr
+    gap: 16px
+
+  .bento-card--main
+    grid-row: span 1
+
+    .bento-card__img-wrap
+      height: 240px
+
+  .nav
+    display: none // временное решение, пока нет бургера
+
+// ============================================
+//  Телефоны (до 576px)
+// ============================================
+// ============================================
+//  Планшеты (до 992px)
+// ============================================
+@media (max-width: 992px)
+  .about-container
+    grid-template-columns: 1fr
+    gap: 40px
+
+  .portfolio-grid
+    grid-template-columns: repeat(2, 1fr)
+    gap: 20px
+
+  .process-grid
+    grid-template-columns: 1fr
+    gap: 24px
+
+  .process-line
+    display: none
+
+  .footer-grid
+    grid-template-columns: 1fr
+    gap: 40px
+    text-align: center
+
+  .footer-grid > *
+    display: flex
+    flex-direction: column
+    align-items: center
+
+// ============================================
+//  Планшеты поменьше / большие телефоны (до 768px)
+// ============================================
+@media (max-width: 768px)
+  .hero-title
+    font-size: clamp(28px, 8vw, 42px)
+
+  .hero-subtitle
+    font-size: 16px
+
+  .about-bento
+    grid-template-columns: 1fr
+    gap: 16px
+
+  .bento-card--main
+    grid-row: span 1
+
+    .bento-card__img-wrap
+      height: 240px
+
+  .nav
+    display: none // временное решение, пока нет бургера
+
+// ============================================
+//  Телефоны (до 576px)
+// ============================================
+@media (max-width: 576px)
+  .portfolio-grid
+    grid-template-columns: 1fr
+    gap: 16px
+
+  .hero-title
+    font-size: 32px
+    line-height: 1.2
 
   .hero-subtitle
     font-size: 15px
 
-  .nav
-    display: none // Позже сюда можно повесить мобильное «гамбургер» меню
-
-  .about-bento
-    grid-template-columns: 1fr
+  .modal__content
+    padding: 28px 18px
+    margin: 0 12px
+    width: calc(100% - 24px)
 
   .bento-card--main
-    grid-row: span 1
-    
     .bento-card__img-wrap
-      height: 220px
+      height: 200px
 
-  .portfolio-grid
-    grid-template-columns: 1fr
-
-  .modal__content
-    padding: 24px 16px
+  .process-card
+    padding: 20px
