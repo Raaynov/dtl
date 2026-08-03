@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Детейлинг & Автоателье</title>
+</head>
+<body>
+
+  <!-- 1. ПЕРВЫЙ ЭКРАН (HERO) -->
+  <section class="hero-section" id="hero">
+    <header class="header">
+      <div class="container header-container">
+        <a href="#hero" class="logo">DTL</a>
+        <nav class="nav">
+          <a href="#about">О НАС</a>
+          <a href="#portfolio">НАШИ РАБОТЫ</a>
+          <a href="#process">ЭТАПЫ</a>
+          <a href="#footer">КОНТАКТЫ</a>
+        </nav>
+        <a href="tel:+79990000000" class="phone">+7 (999) 000-00-00</a>
+      </div>
+    </header>
+
+    <div class="container hero-container">
+      <div class="hero-content">
+        <span class="section-badge">ПРЕМИУМ ДЕТЕЙЛИНГ</span>
+        <h1 class="hero-title">ПРЕМИАЛЬНЫЙ ДЕТЕЙЛИНГ</h1>
+        <p class="hero-subtitle">Защита кузова и безупречный вид вашего авто с гарантией качества.</p>
+        <a href="#footer" class="btn">ЗАПИСАТЬСЯ</a>
+      </div>
+    </div>
+  </section>
+
+ <!-- 2. СЕКЦИЯ «О НАС» (BENTO GRID) -->
+  <section class="about-section" id="about">
+    <div class="container about-container">
+      
+      <div class="about-sidebar">
+        <span class="section-badge">ПОЧЕМУ МЫ?</span>
+        <h2 class="about-title">Премиальный уход за вашим авто</h2>
+        <p class="about-desc">
+          Возвращаем авто заводской вид и защищаем его на годы. Используем премиальную автохимию, полиуретановые пленки и керамику.
+        </p>
+        <a href="#footer" class="btn">РАССЧИТАТЬ СТОИМОСТЬ</a>
+      </div>
+
+      <div class="about-bento">
+        <!-- Карточка 1: Белый Porsche в снегу -->
+        <div class="bento-card bento-card--main">
+          <div class="bento-card__img-wrap">
+            <img src="https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?q=80&w=1000&auto=format&fit=crop" alt="Porsche 911 GT3">
+          </div>
+          <div class="bento-card__info">
+            <h3>Защита полиуретаном</h3>
+            <p>Полная оклейка кузова бронепленкой от сколов, царапин и пескоструя.</p>
+          </div>
+        </div>
+
+        <!-- Карточка 2: Иконка -->
+        <div class="bento-card bento-card--feature">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5cdb95" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Полировка и керамика</h3>
+          <p>Глубокая полировка кузова с многослойным керамическим покрытием.</p>
+        </div>
+
+        <!-- Карточка 3: Тёмный капот Lambo -->
+        <div class="bento-card bento-card--media">
+          <img src="https://images.unsplash.com/photo-1544829099-b9a0c07fad1a?q=80&w=1000&auto=format&fit=crop" alt="Lamborghini Detail">
+          <div class="media-overlay"></div>
+          <span class="media-tag">Детализация 100%</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 3. СЕКЦИЯ ПОРТФОЛИО (6 УНИКАЛЬНЫХ КАРТОЧЕК) -->
+  <section class="portfolio-section" id="portfolio">
+    <div class="container">
+      <div class="portfolio-header">
+        <span class="section-badge">ПОРТФОЛИО</span>
+        <h2 class="section-title">Результаты нашей работы</h2>
+      </div>
+
+      <div class="portfolio-grid">
+        <!-- 1 -->
+        <div class="portfolio-card">
+          <img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?q=80&w=600&auto=format&fit=crop" alt="BMW M5">
+          <div class="portfolio-card__overlay">
+            <h4>Детейлинг интерьера & Кожа</h4>
+            <p>BMW M5 Competition (F90)</p>
+          </div>
+        </div>
+
+        <!-- 2 -->
+        <div class="portfolio-card">
+          <img src="https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?q=80&w=600&auto=format&fit=crop" alt="Audi RS6">
+          <div class="portfolio-card__overlay">
+            <h4>Оклейка зоны риска & Глянец</h4>
+            <p>Audi RS6 Avant (C8)</p>
+          </div>
+        </div>
+
+        <!-- 3 -->
+        <div class="portfolio-card">
+          <img src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?q=80&w=600&auto=format&fit=crop" alt="Mercedes AMG GT">
+          <div class="portfolio-card__overlay">
+            <h4>Восстановительная полировка</h4>
+            <p>Mercedes-AMG GT R</p>
+          </div>
+        </div>
+
+        <!-- 4 -->
+        <div class="portfolio-card">
+          <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?q=80&w=600&auto=format&fit=crop" alt="Mercedes G-Class">
+          <div class="portfolio-card__overlay">
+            <h4>Матовый полиуретан</h4>
+            <p>Mercedes-Benz G 63 AMG</p>
+          </div>
+        </div>
+
+        <!-- 5 -->
+        <div class="portfolio-card">
+          <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?q=80&w=600&auto=format&fit=crop" alt="Corvette">
+          <div class="portfolio-card__overlay">
+            <h4>Керамика 9H в 3 слоя</h4>
+            <p>Chevrolet Corvette C7</p>
+          </div>
+        </div>
+
+        <!-- 6 -->
+        <div class="portfolio-card">
+          <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=600&auto=format&fit=crop" alt="Porsche Taycan">
+          <div class="portfolio-card__overlay">
+            <h4>Защита дисков & Суппорты</h4>
+            <p>Porsche Taycan Turbo S</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. СЕКЦИЯ «ЭТАПЫ РАБОТЫ» -->
+  <section class="process-section" id="process">
+    <div class="container">
+      <div class="process-header">
+        <span class="section-badge">ПРОЦЕСС</span>
+        <h2 class="section-title">Как происходит обслуживание</h2>
+      </div>
+
+      <div class="process-wrapper">
+        <div class="process-line"></div>
+
+        <div class="process-grid">
+          <!-- Шаг 1 -->
+          <div class="process-card">
+            <div class="process-card__head">
+              <span class="step-tag">Этап 01</span>
+              <div class="process-card__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5cdb95" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              </div>
+            </div>
+            <h3>Осмотр и смета</h3>
+            <p>Оцениваем состояние ЛКП под спектральным светом, подбираем толщину пленки или состав керамики, фиксируем стоимость.</p>
+          </div>
+
+          <!-- Шаг 2 -->
+          <div class="process-card">
+            <div class="process-card__head">
+              <span class="step-tag">Этап 02</span>
+              <div class="process-card__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5cdb95" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+              </div>
+            </div>
+            <h3>Подготовка и нанесение</h3>
+            <p>Трехфазная мойка, глубокая очистка глиной, обезжиривание и нанесение покрытий в чистом боксе без пыли.</p>
+          </div>
+
+          <!-- Шаг 3 -->
+          <div class="process-card">
+            <div class="process-card__head">
+              <span class="step-tag">Этап 03</span>
+              <div class="process-card__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5cdb95" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              </div>
+            </div>
+            <h3>Контроль и выдача</h3>
+            <p>Финишируем инспекционным светом, высушиваем состав, выдаем гарантийный сертификат и рекомендации.</p>
+            <div class="guarantee-badge">Гарантия до 5 лет</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. ПОДВАЛ (FOOTER) -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-col--brand">
+          <a href="#hero" class="logo">DTL</a>
+          <div class="footer-legal">
+            <p class="company-name">ИП Колотушкин А.А.</p>
+            <p>ОГРНИП 321774600000000</p>
+            <p>ИНН 770000000000</p>
+            <p class="copyright">© 2026 Detailing Studio. Все права защищены.</p>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-title">Контакты</h4>
+          <ul class="footer-contacts">
+            <li>
+              <span class="contact-label">Адрес:</span>
+              <span class="contact-value">ул. Пушкина, дом Колотушкина, д. 7</span>
+            </li>
+            <li>
+              <span class="contact-label">Телефон:</span>
+              <a href="tel:+79990000000" class="contact-link">+7 (999) 000-00-00</a>
+            </li>
+            <li>
+              <span class="contact-label">Время работы:</span>
+              <span class="contact-value">Ежедневно с 10:00 до 21:00</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-title">Меню</h4>
+          <nav class="footer-nav">
+            <a href="#hero">Главная</a>
+            <a href="#about">О нас</a>
+            <a href="#portfolio">Наши работы</a>
+            <a href="#process">Этапы работы</a>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- МОДАЛЬНОЕ ОКНО (РАССЧЕТ СТОИМОСТИ) -->
+  <div class="modal" id="calcModal">
+    <div class="modal__overlay" id="modalOverlay"></div>
+    <div class="modal__content">
+      <button class="modal__close" id="modalClose">&times;</button>
+      
+      <span class="section-badge">РАСЧЕТ СТОИМОСТИ</span>
+      <h3 class="modal__title">Узнайте стоимость детейлинга</h3>
+      <p class="modal__subtitle">Заполните форму, и мы свяжемся с вами в течение 10 минут для детального расчета.</p>
+
+      <form class="modal__form" onsubmit="event.preventDefault(); alert('Заявка успешно отправлена!');">
+        <div class="form-group">
+          <label for="carModel">Марка и модель авто</label>
+          <input type="text" id="carModel" placeholder="Например: Porsche 911" required>
+        </div>
+
+        <div class="form-group">
+          <label for="serviceType">Интересующая услуга</label>
+          <select id="serviceType" required>
+            <option value="" disabled selected>Выберите услугу</option>
+            <option value="ppf">Защита полиуретановой пленкой</option>
+            <option value="polishing">Восстановительная полировка</option>
+            <option value="ceramic">Нанесение керамики 9H</option>
+            <option value="interior">Детейлинг салона & кожа</option>
+            <option value="complex">Комплексный уход</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="userPhone">Номер телефона</label>
+          <input type="tel" id="userPhone" placeholder="+7 (___) ___-__-__" required>
+        </div>
+
+        <button type="submit" class="btn btn--full">ПОЛУЧИТЬ РАСЧЕТ</button>
+      </form>
+    </div>
+  </div>
+</body>
+<script type="module" src="/src/main.js"></script>
+
+</html>

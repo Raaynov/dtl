@@ -1,0 +1,591 @@
+// ==========================================
+// 1. СБРОС И ОБЩИЕ НАСТРОЙКИ
+// ==========================================
+*
+  margin: 0
+  padding: 0
+  box-sizing: border-box
+
+html
+  scroll-behavior: smooth
+
+body
+  font-family: 'Inter', system-ui, -apple-system, sans-serif
+  background-color: #121212
+  color: #ffffff
+  line-height: 1.6
+  overflow-x: hidden
+
+.container
+  max-width: 1200px
+  margin: 0 auto
+  padding: 0 20px
+  width: 100%
+
+.section-badge
+  display: inline-block
+  background: rgba(92, 219, 149, 0.1)
+  color: #5cdb95
+  border: 1px solid rgba(92, 219, 149, 0.3)
+  padding: 6px 16px
+  border-radius: 20px
+  font-size: 12px
+  font-weight: 700
+  letter-spacing: 1px
+  text-transform: uppercase
+  margin-bottom: 16px
+
+.section-title
+  font-size: 32px
+  font-weight: 800
+  color: #ffffff
+
+.btn
+  display: inline-flex
+  align-items: center
+  justify-content: center
+  background: #5cdb95
+  color: #121212
+  font-weight: 700
+  font-size: 13px
+  letter-spacing: 0.5px
+  padding: 14px 28px
+  border-radius: 8px
+  text-decoration: none
+  transition: all 0.25s ease
+  box-shadow: 0 4px 20px rgba(92, 219, 149, 0.25)
+
+  &:hover
+    background: #6effb0
+    transform: translateY(-2px)
+    box-shadow: 0 6px 25px rgba(92, 219, 149, 0.4)
+
+// ==========================================
+// 2. ПЕРВЫЙ ЭКРАН (HERO)
+// ==========================================
+.hero-section
+  min-height: 100vh
+  background-color: #121212
+  background-image: linear-gradient(180deg, rgba(18, 18, 18, 0.65) 0%, rgba(18, 18, 18, 0.95) 100%), url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=2000&auto=format&fit=crop')
+  background-size: cover
+  background-position: center
+  background-repeat: no-repeat
+  display: flex
+  flex-direction: column
+
+.header
+  padding: 24px 0
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08)
+
+.header-container
+  display: flex
+  align-items: center
+  justify-content: space-between
+
+.logo
+  font-size: 22px
+  font-weight: 900
+  color: #5cdb95
+  text-decoration: none
+  letter-spacing: 2px
+
+.nav
+  display: flex
+  gap: 32px
+
+  a
+    color: rgba(255, 255, 255, 0.7)
+    text-decoration: none
+    font-size: 13px
+    font-weight: 600
+    letter-spacing: 0.5px
+    transition: color 0.2s ease
+
+    &:hover
+      color: #5cdb95
+
+.phone
+  color: #ffffff
+  text-decoration: none
+  font-weight: 700
+  font-size: 14px
+
+.hero-container
+  flex: 1
+  display: flex
+  align-items: center
+
+.hero-content
+  max-width: 650px
+  padding: 60px 0
+
+.hero-title
+  font-size: 54px
+  font-weight: 900
+  line-height: 1.1
+  margin-bottom: 20px
+
+.hero-subtitle
+  font-size: 18px
+  color: rgba(255, 255, 255, 0.7)
+  margin-bottom: 32px
+
+// ==========================================
+// 3. СЕКЦИЯ «О НАС» (BENTO GRID)
+// ==========================================
+.about-section
+  padding: 100px 0
+  background: #121212
+
+.about-container
+  display: grid
+  grid-template-columns: 320px 1fr
+  gap: 40px
+  align-items: start
+
+.about-sidebar
+  display: flex
+  flex-direction: column
+  align-items: flex-start
+
+.about-title
+  font-size: 32px
+  font-weight: 800
+  line-height: 1.2
+  margin-bottom: 16px
+
+.about-desc
+  color: rgba(255, 255, 255, 0.6)
+  font-size: 14px
+  margin-bottom: 28px
+
+.about-bento
+  display: grid
+  grid-template-columns: repeat(2, 1fr)
+  gap: 20px
+
+.bento-card
+  background: rgba(255, 255, 255, 0.02)
+  border: 1px solid rgba(255, 255, 255, 0.08)
+  border-radius: 20px
+  overflow: hidden
+  position: relative
+  transition: border-color 0.3s ease
+
+  &:hover
+    border-color: rgba(92, 219, 149, 0.4)
+
+  &--main
+    grid-row: span 2
+
+    .bento-card__img-wrap
+      height: 340px
+      background: #000
+      overflow: hidden
+
+      img
+        width: 100%
+        height: 100%
+        object-fit: cover
+        object-position: center
+
+    .bento-card__info
+      padding: 24px
+      h3
+        font-size: 18px
+        margin-bottom: 8px
+      p
+        font-size: 13px
+        color: rgba(255, 255, 255, 0.6)
+
+  &--feature
+    padding: 24px
+    display: flex
+    flex-direction: column
+    justify-content: center
+    gap: 12px
+
+    .feature-icon
+      width: 44px
+      height: 44px
+      background: rgba(92, 219, 149, 0.1)
+      border-radius: 12px
+      display: flex
+      align-items: center
+      justify-content: center
+
+    h3
+      font-size: 16px
+    p
+      font-size: 13px
+      color: rgba(255, 255, 255, 0.6)
+
+  &--media
+    height: 180px
+
+    img
+      width: 100%
+      height: 100%
+      object-fit: cover
+
+    .media-overlay
+      position: absolute
+      inset: 0
+      background: linear-gradient(180deg, transparent 0%, rgba(0, 0, 0, 0.8) 100%)
+
+    .media-tag
+      position: absolute
+      bottom: 16px
+      left: 16px
+      background: rgba(18, 18, 18, 0.8)
+      border: 1px solid rgba(92, 219, 149, 0.4)
+      color: #5cdb95
+      padding: 4px 12px
+      border-radius: 12px
+      font-size: 11px
+      font-weight: 700
+
+// ==========================================
+// 4. СЕКЦИЯ ПОРТФОЛИО (6 КАРТОЧЕК)
+// ==========================================
+.portfolio-section
+  padding: 80px 0
+  background: #121212
+
+.portfolio-header
+  text-align: center
+  margin-bottom: 48px
+
+.portfolio-grid
+  display: grid
+  grid-template-columns: repeat(3, 1fr)
+  gap: 24px
+
+.portfolio-card
+  position: relative
+  height: 240px
+  border-radius: 16px
+  overflow: hidden
+  border: 1px solid rgba(255, 255, 255, 0.08)
+
+  img
+    width: 100%
+    height: 100%
+    object-fit: cover
+    transition: transform 0.4s ease
+
+  &__overlay
+    position: absolute
+    inset: 0
+    background: linear-gradient(180deg, transparent 40%, rgba(0, 0, 0, 0.9) 100%)
+    padding: 20px
+    display: flex
+    flex-direction: column
+    justify-content: flex-end
+
+    h4
+      font-size: 15px
+      font-weight: 700
+      margin-bottom: 2px
+      color: #ffffff
+
+    p
+      font-size: 12px
+      color: #5cdb95
+      font-weight: 600
+
+  &:hover
+    img
+      transform: scale(1.05)
+
+// ==========================================
+// 5. СЕКЦИЯ «ЭТАПЫ РАБОТЫ»
+// ==========================================
+// 5. СЕКЦИЯ «ЭТАПЫ РАБОТЫ»
+.process-section
+  padding: 0px 0 90px 0 // Уменьшили верхний и нижний отступы в 2 раза!
+
+.process-header
+  text-align: center
+  margin-bottom: 50px // Чуть поджали заголовок к карточкам
+
+.process-wrapper
+  position: relative
+
+.process-line
+  position: absolute
+  top: 50%
+  transform: translateY(-50%)
+  left: 5%
+  right: 5%
+  height: 2px
+  background: repeating-linear-gradient(90deg, rgba(92, 219, 149, 0.45) 0, rgba(92, 219, 149, 0.45) 8px, transparent 8px, transparent 16px)
+  background-size: 32px 100%
+  animation: moveDashes 1.2s linear infinite
+  z-index: 1
+
+@keyframes moveDashes
+  0%
+    background-position: 0 0
+  100%
+    background-position: 32px 0
+
+.process-grid
+  display: grid
+  grid-template-columns: repeat(3, 1fr)
+  gap: 24px
+  position: relative
+  z-index: 2
+
+.process-card
+  background: rgba(18, 18, 18, 0.95)
+  border: 1px solid rgba(255, 255, 255, 0.08)
+  border-radius: 20px
+  padding: 32px 24px
+  display: flex
+  flex-direction: column
+  backdrop-filter: blur(10px)
+  transition: all 0.3s ease
+
+  &:hover
+    background: linear-gradient(145deg, rgba(92, 219, 149, 0.08) 0%, rgba(255, 255, 255, 0.02) 100%)
+    border-color: rgba(92, 219, 149, 0.5)
+    box-shadow: 0 0 25px rgba(92, 219, 149, 0.15)
+    transform: translateY(-4px)
+
+  &__head
+    display: flex
+    align-items: center
+    justify-content: space-between
+    margin-bottom: 24px
+
+  .step-tag
+    background: rgba(255, 255, 255, 0.05)
+    color: rgba(255, 255, 255, 0.5)
+    font-size: 11px
+    font-weight: 700
+    padding: 4px 10px
+    border-radius: 12px
+    text-transform: uppercase
+
+  &__icon
+    width: 40px
+    height: 40px
+    background: rgba(92, 219, 149, 0.1)
+    border-radius: 12px
+    display: flex
+    align-items: center
+    justify-content: center
+
+  h3
+    font-size: 18px
+    font-weight: 700
+    margin-bottom: 12px
+
+  p
+    font-size: 13px
+    color: rgba(255, 255, 255, 0.6)
+    line-height: 1.5
+
+  .guarantee-badge
+    margin-top: 16px
+    display: inline-block
+    padding: 4px 10px
+    border: 1px dashed rgba(92, 219, 149, 0.5)
+    color: #5cdb95
+    font-size: 11px
+    border-radius: 6px
+    width: fit-content
+
+// ==========================================
+// 6. ПОДВАЛ (FOOTER)
+// ==========================================
+.footer
+  background-color: #0b0b0b
+  border-top: 1px solid rgba(255, 255, 255, 0.08)
+  padding: 60px 0 40px 0
+
+.footer-grid
+  display: grid
+  grid-template-columns: 1.2fr 1.5fr 1fr
+  gap: 40px
+  align-items: start
+
+.footer-col
+  display: flex
+  flex-direction: column
+  gap: 16px
+
+  &--brand
+    gap: 20px
+
+    .logo
+      width: 50px
+      height: 50px
+
+.footer-legal
+  display: flex
+  flex-direction: column
+  gap: 4px
+  font-size: 13px
+  color: rgba(255, 255, 255, 0.4)
+  line-height: 1.5
+
+  .company-name
+    font-weight: 700
+    color: rgba(255, 255, 255, 0.7)
+    margin-bottom: 4px
+
+  .copyright
+    margin-top: 12px
+    font-size: 12px
+
+.footer-title
+  font-size: 14px
+  font-weight: 700
+  letter-spacing: 1px
+  text-transform: uppercase
+  color: #5cdb95
+  margin-bottom: 8px
+
+.footer-contacts
+  list-style: none
+  display: flex
+  flex-direction: column
+  gap: 12px
+  font-size: 14px
+
+  li
+    display: flex
+    flex-direction: column
+    gap: 2px
+
+  .contact-label
+    font-size: 12px
+    color: rgba(255, 255, 255, 0.4)
+
+  .contact-value
+    color: rgba(255, 255, 255, 0.85)
+
+  .contact-link
+    color: #ffffff
+    text-decoration: none
+    font-weight: 600
+    transition: color 0.2s ease
+
+    &:hover
+      color: #5cdb95
+
+.footer-nav
+  display: flex
+  flex-direction: column
+  gap: 10px
+
+  a
+    color: rgba(255, 255, 255, 0.6)
+    text-decoration: none
+    font-size: 14px
+    transition: all 0.2s ease
+    width: fit-content
+
+    &:hover
+      color: #5cdb95
+      transform: translateX(4px)
+// === 7. МОДАЛЬНОЕ ОКНО ===
+.modal
+  position: fixed
+  inset: 0
+  z-index: 1000
+  display: flex
+  align-items: center
+  justify-content: center
+  opacity: 0
+  pointer-events: none
+  transition: opacity 0.3s ease
+
+  &--active
+    opacity: 1
+    pointer-events: all
+
+    .modal__content
+      transform: translateY(0) scale(1)
+
+  &__overlay
+    position: absolute
+    inset: 0
+    background: rgba(0, 0, 0, 0.75)
+    backdrop-filter: blur(8px)
+
+  &__content
+    position: relative
+    z-index: 2
+    background: #181818
+    border: 1px solid rgba(92, 219, 149, 0.3)
+    border-radius: 20px
+    padding: 40px
+    max-width: 480px
+    width: 90%
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8)
+    transform: translateY(20px) scale(0.95)
+    transition: all 0.3s ease
+
+  &__close
+    position: absolute
+    top: 20px
+    right: 20px
+    background: transparent
+    border: none
+    color: rgba(255, 255, 255, 0.5)
+    font-size: 28px
+    cursor: pointer
+    line-height: 1
+    transition: color 0.2s ease
+
+    &:hover
+      color: #5cdb95
+
+  &__title
+    font-size: 24px
+    font-weight: 800
+    margin-bottom: 8px
+
+  &__subtitle
+    font-size: 13px
+    color: rgba(255, 255, 255, 0.6)
+    margin-bottom: 24px
+
+.modal__form
+  display: flex
+  flex-direction: column
+  gap: 16px
+
+.form-group
+  display: flex
+  flex-direction: column
+  gap: 6px
+
+  label
+    font-size: 12px
+    font-weight: 600
+    color: rgba(255, 255, 255, 0.7)
+
+  input, select
+    background: rgba(255, 255, 255, 0.05)
+    border: 1px solid rgba(255, 255, 255, 0.12)
+    border-radius: 8px
+    padding: 12px 16px
+    color: #ffffff
+    font-size: 14px
+    outline: none
+    transition: border-color 0.2s ease
+
+    &:focus
+      border-color: #5cdb95
+
+    option
+      background: #181818
+      color: #ffffff
+
+.btn--full
+  width: 100%
+  margin-top: 8px
